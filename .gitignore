@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+BEST_MOVES.txt
+BEST_TIME.txt
+LEVEL_PROGRESS.json
+WORLD_2_PROGRESS.json
+LEVEL_STARS.json
+build/
+dist/
+*.spec
+*.zip
