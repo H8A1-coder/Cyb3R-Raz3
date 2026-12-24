@@ -1,7 +1,3 @@
-# Cyb3R-Raz3
-• A fast-paced neon arcade maze runner built with Python &amp; Pygame featuring procedural DFS mazes, 3-star progression, and eclipse fog mechanics.
-
-
 # Cyb3R Raz3
 
 **Cyb3R Raz3** is a fast-paced, synthwave-styled arcade maze runner built in Python and Pygame. Race through procedurally generated neon labyrinths, beat target move and time limits to earn 3-star ratings, and unlock atmospheric new worlds.
