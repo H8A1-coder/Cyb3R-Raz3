@@ -60,11 +60,10 @@
 
 ## Assets & Credits
 
-* **Typography (`audiowide-UI.ttf`):** *Audiowide* font designed by Brian J. Bonislawsky (Astigmatic) via Google Fonts.
-* **Background Music (`BG.mp3`):** Synthwave/electronic background soundtrack sourced from free community audio libraries.
-* **Player Cube & Flame Trail (`cube.png`, `fire_bolt.png`):** Custom-edited pixel/arcade sprites with procedural frame-by-frame trail slicing.
-* **Eclipse Fog (`fog.png`):** Custom-processed pixel/mist sprite sheet with alpha-thresholding and dynamic corridor masking.
-* **UI Icons (`STAR.png`, `LOCK.jpg`):** Custom-rendered vector star polygons and community UI icons.
+* **Game Design, Python Code, Procedural Mazes, Fog Shaders & Vector Star UI:** Created by **H8A1-coder** (MIT Licensed).
+* **Typography (`audiowide-UI.ttf`):** *Audiowide* font by Brian J. Bonislawsky (Astigmatic) via Google Fonts (OFL).
+* **Background Audio (`BG.mp3`):** Sourced from free online community audio libraries.
+* **Sprites & Visual Assets (`cube.png`, `fire_bolt.png`, `fog.png`, `STAR.png`, `LOCK.jpg`):** Sourced via online image search and processed/animated in-engine; all rights belong to their respective original creators.
 
 ---
 
